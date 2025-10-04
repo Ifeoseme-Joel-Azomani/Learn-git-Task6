@@ -1,0 +1,14 @@
+a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    padding: 8px;
+    background: #6c757d;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a:hover {
+    background: #5a6268;
+}
